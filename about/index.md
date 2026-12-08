@@ -2,7 +2,7 @@
 
 你好，我是 <strong>Pfolg</strong>！
 
-气象学专业，ISTJ。线上线下差不多都是这个画风；熟络之后……嗯，你懂的。😎
+非计科专业，ISTJ。线上线下差不多都是这个画风；熟络之后……嗯，你懂的。😎
 
 - <code>P</code> 和 <code>g</code> 取自 <code>pig</code>，即“猪”；
 - <code>fol</code> 截取 <code>fool</code>，即“傻瓜”。
