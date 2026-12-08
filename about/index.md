@@ -30,7 +30,7 @@
 
 <img width="20%" height="auto" style="display: block; margin-left: 0; margin-right: auto;" src="/about/a.gif" alt="期待">
 
-> 怎样，我写得挺有人味的吧！
+我有时会去阅读我过去写的一些文章，实在惨不忍睹，很多内容可能帮助不了读者，但是确有作为耻辱存在的价值，警示我。回顾这些所谓文章，我能看到与现在的我的差距——我在进步，我在前进。愿你也能同我一道，不断求索，丰富学识，无限进步！
 
 </details>
 </div>
