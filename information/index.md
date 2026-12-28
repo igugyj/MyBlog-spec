@@ -3,7 +3,9 @@
 - **项目名称**: FunRadiusP
 - **技术栈**: Next.js + TypeScript + Tailwind CSS
 - **项目类型**: 静态博客网站
-- **开源地址**: <https://github.com/igugyj/FunRadiusP> MIT
+- **开源协议**: MIT
+
+<https://github.com/igugyj/FunRadiusP>
 
 > [!NOTE]
 > 本项目代码：100% AI生成
